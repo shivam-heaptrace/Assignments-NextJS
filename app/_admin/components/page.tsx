@@ -1,8 +1,8 @@
-export default function Dashboard() {
+export default function Admin() {
   return (
     <div>
       <h2 style={{ textAlign: "center", marginTop: "100px" }}>
-        Admin Dashboard page
+        Admin Private page
       </h2>
     </div>
   );

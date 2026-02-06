@@ -36,7 +36,7 @@ export default async function Home() {
       }}
     >
       <h2>Home Page</h2>
-      {productList ? (
+      {productList.length > 0 ? (
         <div className="parent">
           {productList.map((product) => (
             <div className="child" key={product.id}>
@@ -45,7 +45,9 @@ export default async function Home() {
           ))}
         </div>
       ) : (
-        <p>No products in list</p>
+        <div>
+          <p>No products in list</p>
+        </div>
       )}
     </div>
   );

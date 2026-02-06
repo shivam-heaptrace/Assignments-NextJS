@@ -1,0 +1,55 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+form {
+  gap: 30px;
+  width: 300px;
+  margin: 50px;
+  padding: 50px;
+  display: flex;
+  border-radius: 10px;
+  flex-direction: column;
+  background-color: whitesmoke;
+  box-shadow: 4px 4px 4px black;
+  animation: animate 1s ease 0s infinite alternate none;
+}
+
+@keyframes animate {
+  from {
+    transform: translateY(5px);
+  }
+  to {
+    transform: translateY(-5px);
+  }
+}
+
+input {
+  border: none;
+  outline: none;
+  padding: 10px;
+  /* background: transparent; */
+  border-radius: 10px;
+  box-shadow: 4px 4px 4px black;
+}
+input:focus {
+  box-shadow: 4px 4px 6px red;
+}
+button {
+  border: none;
+  outline: none;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 4px 4px 4px black;
+  /* background: transparent; */
+}
+
+button:focus {
+  box-shadow: 4px 4px 6px red;
+}
+
+button:active {
+  transform: translate(2px, 3px);
+}

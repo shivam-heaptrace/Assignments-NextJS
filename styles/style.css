@@ -1,0 +1,45 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.loader {
+  height: 25px;
+  width: 25px;
+  border-radius: 50%;
+  border: 5px solid gray;
+  border-top: 5px solid whitesmoke;
+  animation: animate 1.2s linear 0s infinite forwards;
+}
+
+@keyframes animate {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.parent {
+  gap: 10px;
+  display: flex;
+  padding: 10px;
+  flex-wrap: wrap;
+  flex: 1;
+  justify-content: center;
+}
+
+.child {
+  height: 100px;
+  width: 100px;
+  padding: 30px;
+  cursor: pointer;
+  background: wheat;
+  box-shadow: 4px 4px 2px black;
+}
+
+.child:hover {
+  transform: scale(1.05);
+}

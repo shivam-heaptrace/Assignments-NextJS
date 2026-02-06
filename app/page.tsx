@@ -22,7 +22,7 @@ async function fetchProductList() {
 }
 
 export default async function Home() {
-  // productList = await fetchProductList();
+  productList = await fetchProductList();
 
   return (
     <div

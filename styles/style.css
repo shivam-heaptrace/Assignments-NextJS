@@ -1,0 +1,13 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.child {
+  padding: 15px;
+  background: black;
+  color: whitesmoke;
+  /* box-shadow: 2px 4px 8px black; */
+  border-radius: 10px;
+  text-align: center;
+}

@@ -1,0 +1,11 @@
+GET http://localhost:3000/api
+Cookie: theme=light
+
+###
+GET http://localhost:3000/admin
+Authorization: Bearer 123456
+Cookie: theme=light
+
+###
+GET http://localhost:3000/api/users?email=user101
+Content-Type: application/json
